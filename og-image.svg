@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0d0d0d"/>
+  <!-- Subtle radial glow -->
+  <circle cx="600" cy="315" r="400" fill="#a33030" opacity="0.04"/>
+  <!-- Logo mark -->
+  <circle cx="600" cy="220" r="120" stroke="#a33030" stroke-width="6" fill="none"/>
+  <path d="M480 150L600 80L720 150V290L600 360L480 290V150Z" stroke="#e8e6e3" stroke-width="3" fill="none" opacity="0.3"/>
+  <path d="M520 190L600 140L680 190V250L600 300L520 250V190Z" stroke="#e8e6e3" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M600 170L560 210L600 250L640 210L600 170Z" fill="#a33030"/>
+  <path d="M540 270L600 320L660 270" stroke="#a33030" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Title -->
+  <text x="600" y="410" text-anchor="middle" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="#e8e6e3" letter-spacing="-0.02">Gothic 1 Remake</text>
+  <text x="600" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#a09b96">The Legend is Back  June 5, 2026</text>
+  <!-- Bottom bar -->
+  <line x1="400" y1="490" x2="800" y2="490" stroke="#1e1e1e" stroke-width="1"/>
+  <text x="600" y="530" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#6b6762">Return to the Valley of the Mines  A faithful remake of the genre-defining classic RPG</text>
+  <text x="600" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6b6762">Alkimia Interactive · THQ Nordic · Coming to Steam</text>
+</svg>
